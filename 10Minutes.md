@@ -65,7 +65,7 @@ Create a new `.js` file under `features\` such as `sample_steps.js` with the con
         await this.browser.element('Incorrect username or password.').waitForVisibility()
     })
 
-### Run the Test
+## Run the Test
 Once you have both feature and step definition files in the `features/` directory, open a command prompt in the root directory and execute following command:
 
     node ./node_modules/cucumber/bin/cucumber-js features/ -f json:reports/cucumber_report.json --tags '@MyNewFeature'
@@ -76,7 +76,7 @@ To run a specific scenario using its tag
 
 This should launch the chrome browser and run the test
 
-### Check Results
+## Check Results
 At the end of script output, there's a generated report URL, e.g.:
 
 1 scenario (1 passed)
