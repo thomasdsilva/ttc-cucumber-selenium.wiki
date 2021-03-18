@@ -1,8 +1,10 @@
 # Setup and Run in 10 Minutes
 This is a quick guide showing how to setup the AET environment and run a sample test.
 
+
 ## Environment setup
 See Basic Setup guide.
+
 
 ## Set up a test
 #### Selenium Configuration
@@ -21,6 +23,7 @@ Update the `.config/selenium.json` with the following contents
         "local": "http://localhost:4444"
       }
     }
+
 
 #### Add a feature file
 Create a new `.feature` file under `features\` such as `mytest.feature` with the contents
@@ -65,6 +68,7 @@ Create a new `.js` file under `features\` such as `sample_steps.js` with the con
         await this.browser.element('Incorrect username or password.').waitForVisibility()
     })
 
+
 ## Run the Test
 Once you have both feature and step definition files in the `features/` directory, open a command prompt in the root directory and execute following command:
 
@@ -74,13 +78,12 @@ To run the entire feature file
     node ./node_modules/cucumber/bin/cucumber-js features/ -f json:reports/cucumber_report.json --tags '@InvalidLogin'
 To run a specific scenario using its tag
 
-This should launch the chrome browser and run the test
 
 ## Check Results
 At the end of script output, there's a generated report URL, e.g.:
 
-1 scenario (1 passed)
-3 steps (3 passed)
-1m25.152s
+    1 scenario (1 passed)
+    3 steps (3 passed)
+    1m25.152s
 
-🚀 Cucumber HTML report ./cucumber-framework/reports/Cucumber Test Report 2021-03-18 090536.html generated successfully 👍
+    🚀 Cucumber HTML report ./cucumber-framework/reports/Cucumber Test Report 2021-03-18 090536.html generated successfully 👍
