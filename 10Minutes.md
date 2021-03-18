@@ -66,32 +66,21 @@ Create a new `.js` file under `features\` such as `sample_steps.js` with the con
     })
 
 ### Run the Test
-Once you have both suite.xml and aet.sh files in the same directory, open a command prompt in that directory and execute following command:
+Once you have both feature and step definition files in the `features/` directory, open a command prompt in the root directory and execute following command:
 
-./aet.sh http://localhost:8181
-If your suite file is not named suite.xml or it's in a different directory than aet.sh, you need to specify the suite path:
+    node ./node_modules/cucumber/bin/cucumber-js features/ -f json:reports/cucumber_report.json --tags '@MyNewFeature'
+To run the entire feature file
 
-./aet.sh http://localhost:8181 path/to/my-suite.xml
+    node ./node_modules/cucumber/bin/cucumber-js features/ -f json:reports/cucumber_report.json --tags '@InvalidLogin'
+To run a specific scenario using its tag
+
+This should launch the chrome browser and run the test
 
 ### Check Results
 At the end of script output, there's a generated report URL, e.g.:
 
-Report url:
-http://aet-vagrant/report.html?company=company&project=project&correlationId=company-project-test-suite-1535375408860
-Open the report URL in your browser to see the test results.
+1 scenario (1 passed)
+3 steps (3 passed)
+1m25.152s
 
-Congratulations! You have successfully created and run your first AET test.
-
-### Build and Upload the Application
-You need JDK 8 and Maven 3.3.1 or newer to build the AET application. To build and upload the application use the following command in the application root:
-
-mvn clean install -P upload
-
-#### Upload Vagrant Prequisities:
-In order to be able to deploy bundles to the Karaf instance define the location of the vagrant vm in your settings.xml file ($USER_HOME/.m2):
-
-<server>
-  <id>aet-vagrant-instance</id>
-  <username>developer</username>
-  <password>developer</password>
-</server>
+🚀 Cucumber HTML report ./cucumber-framework/reports/Cucumber Test Report 2021-03-18 090536.html generated successfully 👍
