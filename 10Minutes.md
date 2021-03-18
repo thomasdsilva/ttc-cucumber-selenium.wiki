@@ -3,7 +3,7 @@ This is a quick guide showing how to setup the AET environment and run a sample 
 
 
 ## Environment setup
-See Basic Setup guide.
+See [Basic Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/basicsetup) guide.
 
 
 ## Set up a test
