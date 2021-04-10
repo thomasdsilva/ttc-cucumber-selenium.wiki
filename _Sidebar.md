@@ -1,8 +1,12 @@
 * [Getting Started](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki)
     * [Setup and Run in 10 Minutes](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/10Minutes)
 * How To Use
-    * [Basic Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/basicsetup)
-    * [Advanced Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/advancedsetup)
+    * Environment Setup
+        * [Basic Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/basicsetup)
+        * [Advanced Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/advancedsetup)
+    * [Features](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/features)
+        * [Element Interaction](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/commands)
+        * [Browser Navigation](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/commands)
 * How It Works
 * What's new
 * FAQ
