@@ -1,5 +1,5 @@
 # Setup and Run in 10 Minutes
-This is a quick guide showing how to setup the AET environment and run a sample test.
+This is a quick guide showing how to setup the cucumber-selenium-nodejs environment and run a sample test.
 
 
 ## Environment setup
