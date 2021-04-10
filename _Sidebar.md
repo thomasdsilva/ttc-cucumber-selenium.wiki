@@ -5,8 +5,8 @@
         * [Basic Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/basicsetup)
         * [Advanced Setup](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/advancedsetup)
     * [Features](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/features)
-        * [Element Interaction](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/commands)
-        * [Browser Navigation](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/commands)
+        * [Element Interaction](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/elementinteraction)
+        * [Browser Navigation](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/browsernavigation)
 * How It Works
 * What's new
 * FAQ
