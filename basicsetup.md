@@ -1,6 +1,6 @@
 # Basic Setup
 
-## Visual Studio Code
+## Visual Studio Code [Optional]
 VS Code is a free code editor, which runs on the macOS, Linux, and Windows operating systems.
 
 Follow the platform-specific guides below:
@@ -24,6 +24,6 @@ Download and install supported browsers from [here](https://www.selenium.dev/doc
 To get started in this walkthrough, [install Node.js for your platform](https://nodejs.org/en/download/). The Node Package Manager is included in the Node.js distribution. You'll need to open a new terminal (command prompt) for the node and npm command-line tools to be on your PATH.
 
 ### Install Dependencies
-Once you have NPM loaded on your machine (comes with Node.js distribution), you can type and run the following command from the terminal:
+Once you have NPM loaded on your machine (comes with Node.js distribution), you can, from the home directory of this repo, type and run the following command from the terminal:
 
 `npm install`
