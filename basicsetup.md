@@ -14,7 +14,7 @@ Cloning a repository pulls down a full copy of all the repository data that GitH
 When you clone a repository, you [copy the repository from GitHub to your local machine](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository#cloning-a-repository-using-the-command-line).
 
 ## Selenium and Browsers
-Selenium supports all major browsers on the market such as Chrom(ium), Firefox, Internet Explorer, Opera, and Safari. Where possible, WebDriver drives the browser using the browser’s built-in support for automation, although not all browsers have official support for remote control.
+[Selenium](https://www.selenium.dev/documentation/en/) supports all major browsers on the market such as Chrom(ium), Firefox, Internet Explorer, Opera, and Safari. Where possible, WebDriver drives the browser using the browser’s built-in support for automation, although not all browsers have official support for remote control.
 
 Download and install supported browsers from [here](https://www.selenium.dev/documentation/en/webdriver/driver_requirements/#quick-reference)
 
