@@ -1,6 +1,6 @@
 # Getting Started
 
-## Goal of the framework implementation
+## Our Goal
 The goal of the framework is to allow a less experienced test automation engineer to ability to easily add automated test in most cases.  There will still be time when the framework cannot easily meet the needs of the test or engineer.  This should be a rare circumstance but when it occurs, it should be viewed as an opportunity to improve the framework.  The test development engineer should contact the framework support team for guidance. 
 
 If needed though, a developer can call the selenium webDriver or go directly against the rest api’s and make whatever test that is needed.
