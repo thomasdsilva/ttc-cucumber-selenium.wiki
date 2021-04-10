@@ -12,4 +12,4 @@ You can create a step definition named "I go to product page" and then use it in
 By default, you should be able to create step definitions in plain English. The steps themselves can contain instructions, data and variables that are in double-quotes. 
 
 
-The list of [Commands](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/commands) available is just an example of how you can express it, we actually support many other ways to do it.
+The list of commands for [Element Interaction](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/elementinteraction) and [Browser Navigation](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/browsernavigation) available is just an example of how you can express it, we actually support many other ways to do it.
