@@ -16,7 +16,7 @@ Docker Desktop can be downloaded and installed from [here](https://docs.docker.c
 ### Selenium Docker Setup
 [Docker Compose](https://docs.docker.com/compose/) is the simplest way to start a Grid.
 
-* To get up and running, add the following code to a new file called `docker-compose.yml` to the root directory of your project:
+1. To get up and running, add the following code to a new file called `docker-compose.yml` to the root directory of your project:
 
         version: '3.8'
 
@@ -41,13 +41,13 @@ Docker Desktop can be downloaded and installed from [here](https://docs.docker.c
             environment:
             - HUB_HOST=hub
 
-* Pull and run the images using the command 
+2. Pull and run the images using the command 
 
     `docker-compose up -d`
 
-* Once done, open a browser and navigate to the Selenium Grid console at http://localhost:4444/grid/console to ensure all is well.
+3. Once done, open a browser and navigate to the Selenium Grid console at http://localhost:4444/grid/console to ensure all is well.
 
-* Update the grid parameter to local in `.config/selenium.json` to start using the grid
+4. Update the grid parameter to local in `.config/selenium.json` to start using the grid
 
 
         {
