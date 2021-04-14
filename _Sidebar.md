@@ -13,6 +13,7 @@
             * [Reference to Other Elements](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/otherelements)
             * [Exact Matches and Case](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/exactmatch)
         * [Stored Values](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/storedvalues)
+        * [Tables](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/tables)
 * How It Works
 * What's new
 * FAQ
