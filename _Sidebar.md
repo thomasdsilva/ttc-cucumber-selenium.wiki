@@ -14,6 +14,7 @@
             * [Exact Matches and Case](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/exactmatch)
         * [Stored Values](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/storedvalues)
         * [Tables](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/tables)
+        * [Conditional Execution](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/conditional)
 * How It Works
 * What's new
 * FAQ
