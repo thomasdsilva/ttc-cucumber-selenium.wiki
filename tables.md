@@ -13,7 +13,7 @@ check if a row is visible in a table with certain data in a specific column
 `await this.browser.row('some text here').within().column('Some Column Name').waitForVisibility(15)`
 
 ### Element Interaction
-Data can be entered into text fields, buttons clicked and other items interacted with in several ways. Some examples are:
+We support tables for all kinds of operations including but not limited to: validations (checks), clicks, hover, entering data (enter … into), drag and drop, etc. Data can be entered into text fields, buttons clicked and other items interacted with in several ways. Examples:
 
 `await this.browser.element('new icon').within().row('Some Name').click()`
 
@@ -24,5 +24,8 @@ Data can be entered into text fields, buttons clicked and other items interacted
 `await this.browser.element('input').within().column('Value 1').within().row('some text').atIndex(1).focus()`
 
 `const mytext = await this.browser.column('Type').within().row('1889').atIndex(1).get().text()`
+
+You can also specify row by saying that row should contain a certain value. This way we will check all values of every row to find the one which matches. And then you can use `atIndex()` if you need to interact with a specific row in the matching results.
+
 
 
