@@ -7,6 +7,7 @@
     * [Features](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/features)
         * [Element Interaction](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/elementinteraction)
         * [Browser Navigation](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/browsernavigation)
+        * [Browser Alerts](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/browseralerts)
         * [Referencing Location and Elements](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/referencing)
             * [References](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/references)
             * [Types](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/types)
