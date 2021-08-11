@@ -10,7 +10,7 @@
         * [Browser Alerts](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/browseralerts)
         * [Referencing Location and Elements](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/referencing)
             * [References](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/references)
-            * [Types](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/types)
+            * [Element Types](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/types)
             * [Reference to Other Elements](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/otherelements)
             * [Exact Matches and Case](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/exactmatch)
         * [Stored Values](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/storedvalues)
