@@ -17,6 +17,7 @@
         * [Tables](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/tables)
         * [Conditional Execution](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/conditional)
         * [Screenshots](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/screenshots)
+        * [Console Errors](https://github.com/thomasdsilva/ttc-cucumber-selenium/wiki/consoleerror)
 * How It Works
 * What's new
 * FAQ
