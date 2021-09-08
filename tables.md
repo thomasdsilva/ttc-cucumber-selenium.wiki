@@ -3,6 +3,24 @@ You can refer to table cells by the intersection of the row and column by provid
 
 `await this.browser.element('submit').within().column('Topic').within().row('some text in my row').click()`
 
+### Methods
+#### table()
+helps in locating a table using some visible data or a property
+
+`await this.browser.table('table name or any visible data')`
+#### row()
+helps in locating the first visible row in any table using some visible data or a property
+
+`await this.browser.row('some data visible in the row')`
+#### column()
+helps in locating the first visible column in any table using some visible data or a property
+
+`await this.browser.column('some data visible in the column')`
+#### within()
+helps in locating the first visible column/row in any table using some visible data or a property within a column/row/table
+
+`await this.browser.column('State').within().row('Address entered').within().table('Addresses').get().text()`
+
 ### Validation
 check if a row is visible in a table with certain data
 
