@@ -5,7 +5,7 @@ You can refer to table cells by the intersection of the row and column by provid
 
 ### Methods
 #### table()
-helps in locating a table using some visible data or a property
+helps in locating a table using some visible data or a property, this helps when there are multiple tables on a page with similar data
 
 `await this.browser.table('table name or any visible data')`
 #### row()
