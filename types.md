@@ -5,6 +5,22 @@
 
 `await this.browser.element('Month').write('April')` will fail if "Month" is not an input/edit. 
 
+a list of different element properties used to search for elements is down below
+    'placeholder'
+    'value'
+    'data-test-id'
+    'id'
+    'resource-id'
+    'name'
+    'aria-label'
+    'class'
+    'hint'
+    'title'
+    'tooltip'
+    'alt'
+    'src'
+    'role'
+
 #### Supported types
 * text
 * label
