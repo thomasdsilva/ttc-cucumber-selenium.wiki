@@ -77,6 +77,10 @@ To select a value from dropdown using index of the item
 
 `await this.browser.element('State').within().element('Current Address').select(1)`
 
+or
+
+`await this.browser.option('English').within().dropdown('Language').select()`
+
 ### CSS Attributes
 #### attribute
 To retrieve any css attribute of a selected web element
