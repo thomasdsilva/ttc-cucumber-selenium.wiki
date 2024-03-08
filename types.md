@@ -44,3 +44,14 @@ If the type of the element is known one can also use the below methods
 
 #### radio
 `await this.browser.radio('Month').click()`
+
+#### dropdown
+`await this.browser.dropdown('Language').hover()`
+
+#### dropdown option
+`await this.browser.option('Language').click()`
+Example:
+`await this.browser.dropdown('Language').click()`
+`await this.browser.option('German').click()`
+or
+`await this.browser.option('German').within().dropdown('Language').isDisplayed()`
