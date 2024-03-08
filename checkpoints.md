@@ -1,20 +1,55 @@
 ### Checkpoints
 #### isDisabled
-To check if an input element is disabled on page or not
+To check if an input element is disabled on page
 
 `await this.browser.checkbox('Summer').isDisabled()`
 
 `await this.browser.radio('Euro').isDisabled()`
 
-Note: this returns a true or false which can be used for further processing using an `if` loop
+`await this.browser.button('Login'). isDisabled()`
 
+Note: this is an assertion and throws error if the element is not disabled.
 
-#### isVisible
-To check if an element is visible on page
+#### isEnabled
+To check if an input element is enabled on page
 
-`await this.browser.element('logo').isVisible()`
+`await this.browser.checkbox('Summer').isEnabled()`
 
-Note: this returns a true or false which can be used for further processing using an `if` loop
+`await this.browser.radio('Euro').isEnabled()`
+
+`await this.browser.button('Login').isEnabled()`
+
+Note: this is an assertion and throws error if the element is not enabled.
+
+#### isSelected
+To check if an radio button element is selected on page
+
+`await this.browser.radio('mobile').isSelected()`
+
+Note: this is an assertion and throws error if the radio button is not selected.
+
+#### isNotSelected
+To check if an radio button element is selected on page
+
+`await this.browser.radio('desktop').isNotSelected()`
+
+Note: this is an assertion and throws error if the radio button is selected.
+
+#### isChecked
+To check if an checkbox is checked on page
+
+`await this.browser.checkbox('language').isChecked()`
+
+Note: this is an assertion and throws error if the checkbox is not checked.
+
+#### isUnchecked, isNotChecked
+To check if an checkbox is not checked on page
+
+`await this.browser.checkbox('language').isUnchecked()`
+
+`await this.browser.checkbox('language').isNotChecked()`
+
+Note: this is an assertion and throws error if the checkbox is checked.
 
 #### waitForVisibility
 To pause execution until an element is visible on page
